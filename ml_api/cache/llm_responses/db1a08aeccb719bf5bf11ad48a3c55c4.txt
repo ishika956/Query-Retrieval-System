@@ -1,0 +1,15 @@
+Newton's analysis of motion in resisting media is detailed in his work, particularly in Book II of the "Principia." He discusses how bodies moving through fluids like air or water experience resistance, which depends on factors such as the density of the medium, the velocity of the body, and the shape of the body. Newton's approach involves both theoretical propositions and experimental observations.
+
+Key points from Newton's analysis include:
+
+1. **Resistance Proportional to Velocity and Density**: Newton posits that the resistance a body encounters in a resisting medium is proportional to the density of the medium and the square of the velocity of the body. This is evident in propositions such as Proposition XXXV, where he derives the resistance of a globe moving through a rare medium consisting of equal particles.
+
+2. **Shape and Resistance**: The shape of the body significantly affects the resistance it experiences. Newton compares the resistance of different shapes, such as globes and cylinders, and concludes that a globe experiences less resistance than a cylinder of the same diameter moving at the same velocity. This is discussed in propositions like Proposition XXXIV.
+
+3. **Experimental Verification**: Newton supports his theoretical findings with experimental evidence. For example, he describes experiments with pendulums and falling bodies to demonstrate the effects of resistance and to verify his theoretical predictions.
+
+4. **Fluid Dynamics**: Newton also explores the behavior of fluids themselves, including how pressure is propagated through fluids and how fluids respond to forces. This is covered in sections such as Section VIII, which deals with motion propagated through fluids.
+
+5. **Mathematical Treatment**: Newton uses mathematical methods to quantify resistance and motion. He employs geometric and algebraic techniques to derive relationships between the variables involved, such as velocity, resistance, and density.
+
+In summary, Newton's treatment of motion in resisting media combines theoretical analysis with experimental verification, emphasizing the roles of velocity, density, and shape in determining the resistance experienced by moving bodies.

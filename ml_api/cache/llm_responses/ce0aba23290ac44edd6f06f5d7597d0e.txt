@@ -1,0 +1,9 @@
+Ambulance services offer several benefits and have certain limits as per the provided insurance policy details:
+
+Benefits:
+1% of the sum insured or Rs 2000 (whichever is less) shall be reimbursable in case the patient has to be shifted from residence to hospital in case of admission in Emergency Ward / ICU or from one Hospital / Nursing home to another Hospital / Nursing Home by registered ambulance only for better medical facilities.
+
+Limits:
+The coverage is limited to the specified amount (1% of the sum insured or Rs 2000, whichever is less).
+The ambulance service must be registered.
+The service is only covered for specific scenarios, such as shifting from residence to hospital in case of admission in Emergency Ward / ICU or from one hospital to another for better medical facilities.

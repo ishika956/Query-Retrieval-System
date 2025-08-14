@@ -1,0 +1,13 @@
+In Newton's "Principia," the 'quantity of motion' is defined as the measure of motion that arises from both the velocity and the quantity of matter of an object. It is essentially what we now refer to as momentum, which is the product of an object's mass and its velocity.
+
+Newton distinguishes 'quantity of motion' from 'force' in several ways:
+
+1. **Definition**: 'Quantity of motion' is a measure of an object's motion, combining its mass and velocity. 'Force,' on the other hand, is defined as an action exerted upon a body to change its state of rest or uniform motion. This is outlined in Newton's second law of motion, where force is described as the cause of change in motion.
+
+2. **Nature**: 'Quantity of motion' is a property of a moving body, a combination of its inherent characteristics (mass) and its state of motion (velocity). 'Force' is an external influence that can alter this state of motion.
+
+3. **Mathematical Representation**: 'Quantity of motion' (momentum) is represented as the product of mass and velocity (p = mv). 'Force' is represented as the product of mass and acceleration (F = ma), where acceleration is the rate of change of velocity.
+
+4. **Role in Laws of Motion**: In Newton's first law, the 'quantity of motion' is conserved in the absence of external forces. In the second law, 'force' is directly related to the change in 'quantity of motion' over time.
+
+In summary, 'quantity of motion' refers to the momentum of an object, a combination of its mass and velocity, while 'force' refers to the external influence that can change this momentum.

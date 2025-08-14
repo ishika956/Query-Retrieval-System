@@ -1,0 +1,9 @@
+The documents provided may not be sufficient for a claim for inpatient psychiatric treatment. Here's why:
+
+1. The policy requires that the treatment must be prescribed by a "Medical Practitioner," which is defined as a person registered with the Medical Council of India or equivalent bodies. A general practitioner (GP) is a Medical Practitioner, so their prescription is acceptable.
+
+2. However, the discharge summary must be certified by a registered Clinical Psychologist. While a Clinical Psychologist is a recognized mental health professional, the policy's definitions and claim rules do not explicitly list Clinical Psychologists as eligible practitioners for certifying discharge summaries. The policy specifically mentions Psychiatrists, who are Medical Practitioners with specialized training in psychiatry, for mental health-related treatments and certifications.
+
+3. The policy states that claims for mental illnesses must follow the process defined under Clause VI.3 and VI.4, which typically require detailed medical documentation, including prescriptions and discharge summaries from the treating Medical Practitioner.
+
+Therefore, while the prescription from the GP is acceptable, the discharge summary should ideally be certified by a Psychiatrist to fully comply with the policy's requirements. If the policyholder can provide additional documentation or clarification that a Clinical Psychologist's certification is acceptable under the policy terms, the claim might still be processed. Otherwise, there is a risk of the claim being rejected or delayed.

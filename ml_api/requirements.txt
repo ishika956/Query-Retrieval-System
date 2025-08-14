@@ -1,0 +1,12 @@
+flask
+pdfplumber
+python-docx
+faiss-cpu
+sentence-transformers
+google-generativeai
+nginx
+pandas
+numpy
+PyPDF2
+mistralai
+

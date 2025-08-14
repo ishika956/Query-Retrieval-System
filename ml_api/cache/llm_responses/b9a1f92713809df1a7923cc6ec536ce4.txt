@@ -1,0 +1,5 @@
+If an insured person had prior continuous coverage under a different insurer and recently ported to this policy, the waiting period for a specific illness like knee replacement due to osteoarthritis would be treated as follows:
+
+The waiting period for the knee replacement surgery would be reduced to the extent of the prior coverage. This is because the policy states that if the insured person is continuously covered without any break as defined under the portability norms of the IRDAI (Insurance Product) Regulations 2024, the waiting period for pre-existing diseases and specific illnesses would be reduced based on the prior coverage period.
+
+In this case, since knee replacement due to osteoarthritis is listed under specific waiting periods, the waiting period would be reduced by the duration of the prior continuous coverage under the previous insurer. This means that the time already served under the previous policy would be considered, and the remaining waiting period, if any, would need to be served under the new policy.

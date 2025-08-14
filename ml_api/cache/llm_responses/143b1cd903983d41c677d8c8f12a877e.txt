@@ -1,0 +1,10 @@
+Newton explains the perturbation of planetary orbits due to other planets through his law of universal gravitation and the principles outlined in his "Philosophiæ Naturalis Principia Mathematica." According to Newton, all bodies in the universe attract each other with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centers. This mutual gravitational attraction causes perturbations in the orbits of planets.
+
+Here are the key points from the relevant clauses:
+
+The gravitational forces between planets cause them to deviate from perfect elliptical orbits.
+The force of gravity acting on a planet is influenced by the gravitational pull of other planets, leading to perturbations.
+These perturbations are more significant when planets are near their conjunctions due to stronger mutual gravitational interactions.
+Newton demonstrated that the gravitational forces decrease with the square of the distance from the planet's center, which helps explain the variations in planetary orbits.
+The mutual attractions between planets cause disturbances in their motions, which Newton detailed through various propositions and corollaries in his work.
+Newton's calculations and observations showed that the gravitational interactions between planets could account for the observed perturbations in their orbits.

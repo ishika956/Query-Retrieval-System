@@ -1,0 +1,5 @@
+The reimbursement of associated expenses when the insured opts for a single private room costing more than the allowed room rent limit is governed by the "Proportionate Clause." According to this clause, if the insured chooses a room with a rate exceeding the policy's specified limit, the reimbursement or payment of all associated medical expenses will be adjusted proportionally. This adjustment is based on the ratio of the admissible room rate per day to the actual room rate per day charged by the hospital.
+
+Here is the relevant clause:
+
+In case of admission to a room at rates exceeding the limits mentioned in the Policy Schedule/Certificate of Insurance (for Clause III.A.1.A), the reimbursement/payment of all associated medical expenses incurred at the Hospital shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent.

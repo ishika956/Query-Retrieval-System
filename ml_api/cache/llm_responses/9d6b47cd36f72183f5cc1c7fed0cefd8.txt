@@ -1,0 +1,10 @@
+When an insured requests a cashless facility for hospitalization at a network provider and subsequently changes their treatment plan resulting in a higher estimate, the hospital/provider must follow these steps to maintain cashless eligibility:
+
+The Network Provider shall obtain a fresh authorization letter from the insurer in accordance with the process described under the policy clauses. This typically involves:
+Notifying the TPA or insurer about the change in the treatment plan and the revised estimate.
+Providing updated medical records and justification for the change in treatment.
+Ensuring that all necessary documents and information are submitted to the TPA or insurer for review.
+Waiting for the TPA or insurer to issue a new pre-authorization letter based on the revised treatment plan and estimate.
+Once the new pre-authorization is approved, proceeding with the updated treatment plan as per the new authorization.
+
+The insured person will be required to settle all non-admissible expenses, expenses above specified sub-limits (if applicable), co-payments, and/or opted deductible directly with the hospital.

@@ -1,0 +1,22 @@
+Based on the policy definitions and limits provided, here is the explanation for which expenses can be claimed:
+
+**Pre-hospitalization Expenses:**
+Pre-hospitalization expenses incurred 18 days before admission can be claimed, provided:
+- The expenses are related to the same condition for which the insured person was hospitalized.
+- The inpatient hospitalization claim for such hospitalization is admissible by the insurance company.
+
+**Post-hospitalization Expenses:**
+Post-hospitalization expenses incurred 20 days after discharge can be claimed, provided:
+- The expenses are for the same condition for which the insured person was hospitalized.
+- The inpatient hospitalization claim for such hospitalization is admissible by the insurance company.
+
+**Relevant Clauses:**
+- **Pre-hospitalization Medical Expenses (Clause 36):** Medical expenses incurred during a predefined number of days preceding hospitalization, provided they are for the same condition and the hospitalization claim is admissible.
+- **Post-hospitalization Medical Expenses (Clause 37):** Medical expenses incurred during a predefined number of days immediately after discharge, provided they are for the same condition and the hospitalization claim is admissible.
+
+**Exclusions and Conditions:**
+- The claims for both pre- and post-hospitalization expenses are settled on a reimbursement basis.
+- The insured person must submit relevant claim papers and cash receipts within the prescribed time limit.
+- The expenses must be reasonable and customary charges as defined in the policy.
+
+Therefore, both the pre-hospitalization expenses (18 days before admission) and post-hospitalization expenses (20 days after discharge) can be claimed, subject to the conditions and limits specified in the policy.

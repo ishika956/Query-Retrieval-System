@@ -1,0 +1,8 @@
+Newton demonstrates that gravity is inversely proportional to the square of the distance between two masses through his work in the "Principia." He uses mathematical proofs and observations of celestial mechanics to establish this relationship. Here are the key points from the text that explain this demonstration:
+
+Newton's law of universal gravitation states that the force of gravity between two masses is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centers.
+Newton verifies this law by examining the motions of celestial bodies, such as the planets and their moons. He observes that the centripetal forces acting on these bodies follow the inverse square law.
+In Proposition LXIII and other related propositions, Newton mathematically proves that if two bodies attract each other with forces inversely proportional to the square of their distance, they will describe conic sections (such as ellipses) around their common center of gravity.
+Newton uses the example of the moon's orbit around the Earth to demonstrate this principle. He calculates the force required to keep the moon in its orbit and shows that it follows the inverse square law.
+Newton also extends this principle to the planets revolving around the sun, showing that the same inverse square law applies to their motions.
+By combining these observations and mathematical proofs, Newton establishes that the force of gravity between any two masses is indeed inversely proportional to the square of the distance between them.

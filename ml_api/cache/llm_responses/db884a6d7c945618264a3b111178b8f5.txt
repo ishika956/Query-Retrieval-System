@@ -1,0 +1,8 @@
+The internal claim settlement algorithm used by the insurer is not explicitly detailed in the provided policy document. However, the general process for claim settlement is outlined as follows:
+
+The insurer will settle the claim within 30 days from the date of receipt of the last necessary document.
+If the claim requires further investigation, it will be initiated and completed within 30 days from the date of receipt of the last necessary document, and the claim will be settled within 45 days.
+In case of any delay in payment, the insurer is liable to pay interest at a rate which is 2% above the bank rate prevalent at the beginning of the financial year in which the claim is settled.
+The insured must submit all necessary documents, including original bills, receipts, discharge certificates, medical history, and other relevant reports, within 15 days of discharge from the hospital.
+The insurer may require additional information or clarification, which must be provided by the insured.
+Upon acceptance of an offer of settlement by the insured, payment will be made within 7 days.

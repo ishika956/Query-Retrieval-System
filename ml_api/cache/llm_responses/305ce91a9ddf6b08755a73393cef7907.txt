@@ -1,0 +1,13 @@
+Newton derives Kepler's Second Law from his laws of motion and gravitation by demonstrating that the force acting on a planet is directed towards the sun and that the areas swept out by the planet in equal times are proportional to the time intervals. This is achieved through the following steps:
+
+1. Newton's Second Law of Motion states that the force acting on a body is equal to the rate of change of its momentum. For a planet orbiting the sun, this force is directed towards the sun.
+
+2. Newton's Law of Universal Gravitation states that the gravitational force between two bodies is proportional to the product of their masses and inversely proportional to the square of the distance between them. This means that the gravitational force acting on a planet is directed towards the sun and decreases with the square of the distance from the sun.
+
+3. By combining these two laws, Newton shows that the gravitational force acting on a planet is a centripetal force, meaning it is directed towards a fixed point (the sun) and causes the planet to move in a curved path.
+
+4. Newton then uses geometric arguments to show that the areas swept out by the planet in equal times are proportional to the time intervals. This is done by considering the small triangles formed by the planet's position and the sun at equal time intervals. The area of each triangle is proportional to the time interval because the force (and thus the velocity component perpendicular to the radius vector) is constant.
+
+5. Therefore, as the planet moves in its orbit, it sweeps out equal areas in equal times, which is Kepler's Second Law.
+
+In summary, Newton uses his laws of motion and gravitation to show that the gravitational force acting on a planet is a centripetal force, and then uses geometric arguments to demonstrate that this force results in the planet sweeping out equal areas in equal times.

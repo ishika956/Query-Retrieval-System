@@ -1,0 +1,4 @@
+The claim is not eligible because the hospitalization duration was less than 24 hours. According to the policy, an "In-patient" is defined as an insured person who is admitted to a hospital and stays for at least 24 hours for the sole purpose of receiving treatment. The relevant category is:
+
+In-patient
+Definition: An Employee/Member or Dependent who is admitted to a Hospital and stays for at least 24 hours for the sole purpose of receiving Treatment.

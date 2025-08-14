@@ -1,0 +1,6 @@
+Based on the policy clauses, the hospitalization expenses for evaluation with negative test results and no treatment are not claimable. This is primarily due to the following exclusions:
+
+- **Investigation & Evaluation (Code-Excl04)**: Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded.
+- **Non-Medical Expenses**: Any expenses not consistent with or incidental to the diagnosis and treatment of the illness/injury for which the insured person was hospitalized are excluded.
+
+Since the hospitalization was for evaluation purposes only and no treatment was administered, the expenses would fall under the exclusions mentioned above, making them non-claimable.

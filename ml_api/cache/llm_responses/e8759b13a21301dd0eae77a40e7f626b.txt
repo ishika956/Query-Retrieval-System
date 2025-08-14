@@ -1,0 +1,38 @@
+I'm sorry, but I don't have access to specific customer care conversation scripts or chat logs for claim queries. However, I can guide you on how to typically handle a claim query based on the provided policy details. Here’s a general script for a customer care representative handling a claim query:
+
+Customer Care Representative: "Good morning/afternoon, thank you for contacting [Company Name] customer care. How may I assist you today?"
+
+Customer: "I would like to inquire about my claim status."
+
+Customer Care Representative: "Certainly. Could you please provide me with your policy number and the date of hospitalization?"
+
+Customer: "My policy number is [Policy Number] and the date of hospitalization was [Date]."
+
+Customer Care Representative: "Thank you. Could you also confirm your name and date of birth for verification purposes?"
+
+Customer: "My name is [Name] and my date of birth is [Date of Birth]."
+
+Customer Care Representative: "Thank you for providing the details. I see that your claim is currently under process. It was received on [Date] and is being reviewed by our claims department. As per our policy, we aim to settle claims within 30 days from the date of receipt of the last necessary document."
+
+Customer: "What documents are required for the claim process?"
+
+Customer Care Representative: "For a claim, you need to submit the following documents within 15 days of discharge from the hospital:
+Original bills and receipts
+Discharge certificate or card from the hospital
+Doctor’s consultation reports and medical history
+Original cash memos from the hospital or chemist, supported by proper prescription
+Pathological and other test reports
+Surgeon’s certificate stating the diagnosis and nature of the operation performed
+Any other documents as required by the TPA or company."
+
+Customer: "What if there is a delay in the payment?"
+
+Customer Care Representative: "In case of any delay in payment, the company is liable to pay interest at a rate which is 2% above the bank rate prevalent at the beginning of the financial year in which the claim is settled."
+
+Customer: "How can I escalate if I am not satisfied with the claim settlement?"
+
+Customer Care Representative: "If you are not satisfied with the claim settlement, you can approach our Customer Service Department at our Policy issuing office, concerned Divisional Office, concerned Regional Office, or our Head Office. You can also approach the Insurance Ombudsman for grievance redressal. The contact details are available on our website and policy document."
+
+Customer: "Thank you for your help."
+
+Customer Care Representative: "You’re welcome. If you have any further questions or need additional assistance, please feel free to contact us. Have a great day!"

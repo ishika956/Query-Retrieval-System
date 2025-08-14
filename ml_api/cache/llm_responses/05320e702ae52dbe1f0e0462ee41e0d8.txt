@@ -1,0 +1,15 @@
+Newton's three laws of motion are:
+
+1. **First Law (Law of Inertia)**: Every body perseveres in its state of rest or of uniform motion in a right line, unless it is compelled to change that state by forces impressed thereon.
+
+2. **Second Law**: The alteration of motion is ever proportional to the motive force impressed and is made in the direction of the right line in which that force is impressed.
+
+3. **Third Law**: To every action there is always opposed an equal reaction; or the mutual actions of two bodies upon each other are always equal and directed to contrary parts.
+
+In celestial mechanics, these laws apply as follows:
+
+- **First Law**: Planets and other celestial bodies continue in their state of motion (or rest) unless acted upon by an external force, such as gravity from another celestial body.
+
+- **Second Law**: The force of gravity acting on a planet causes it to accelerate towards the source of gravity, such as the Sun. This explains the elliptical orbits of planets as described by Kepler's laws.
+
+- **Third Law**: The gravitational force exerted by a planet on a star is equal and opposite to the force exerted by the star on the planet. This mutual interaction governs the orbits of planets and moons around their central bodies.

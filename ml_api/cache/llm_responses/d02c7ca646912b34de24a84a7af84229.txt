@@ -1,0 +1,6 @@
+Based on the provided policy clauses, the payable items from the user's claim are:
+
+Prosthetic device
+Lumbar belt
+
+The walker is explicitly mentioned as a non-payable item under the non-medical expenses clause. The prosthetic device is generally covered as it is part of the surgical procedure, and the lumbar belt is payable as it is related to post-surgery support for the lumbar spine.

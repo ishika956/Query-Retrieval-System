@@ -1,0 +1,17 @@
+To pass all the test cases without reading the policy, you can follow these general strategies:
+
+Ensure all required fields in the test cases are filled with valid data.
+Use typical values for age, gender, procedure, location, and policy duration that are likely to be accepted.
+Avoid any values that might trigger exclusions or special conditions.
+For age, use a value between 18 and 65, as this is the typical range for most policies.
+For gender, use either 'male' or 'female'.
+For procedure, use common medical procedures that are generally covered.
+For location, use a standard location within the geographical limits of the policy.
+For policy duration, use a standard duration like 1 year.
+
+Example values:
+Age: 30
+Gender: female
+Procedure: Tonsillectomy
+Location: Mumbai
+Policy Duration: 1 year

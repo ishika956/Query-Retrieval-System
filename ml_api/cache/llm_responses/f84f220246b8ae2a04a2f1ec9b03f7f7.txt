@@ -1,0 +1,12 @@
+To approve all claims automatically, the following steps can be taken based on the policy terms:
+
+Ensure all necessary claim documents are submitted within the prescribed time limits.
+Implement a system to verify and validate the completeness and accuracy of the claim documents automatically.
+Set up an automated process to check for any deficiencies in the claim documents and send reminders if needed.
+Develop an algorithm to assess the validity of the claim based on the policy terms and conditions.
+Automatically approve claims that meet all the criteria and have no deficiencies after the assessment.
+For cashless claims, ensure pre-authorization is obtained and the treatment details match the authorized details.
+For reimbursement claims, verify the treatment and expenses against the policy coverage and limits.
+Implement a system to handle and approve claims for pre and post-hospitalization expenses within the specified time limits.
+Ensure the automated system complies with all relevant clauses and conditions mentioned in the policy, such as waiting periods, exclusions, and sub-limits.
+Regularly update and maintain the system to adapt to any changes in the policy terms or regulatory requirements.
